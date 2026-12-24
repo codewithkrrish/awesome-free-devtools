@@ -1,0 +1,28 @@
+name: Link check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    # Weekly, so a dead link or a quietly changed page shows up on its own.
+    - cron: "17 4 * * 1"
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate entry format
+        run: python3 check_links.py
+      - name: Run tests
+        run: |
+          pip install pytest
+          python3 -m pytest tests/ -q
+      - name: Check links are alive (weekly / manual only)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: python3 check_links.py --online
