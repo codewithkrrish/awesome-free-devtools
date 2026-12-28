@@ -120,3 +120,6 @@ belongs to its owners, and their terms are theirs.
 
 Built and maintained by [Krrish](https://github.com/codewithkrrish) ·
 Instagram [@espreesio](https://www.instagram.com/espreesio)
+
+
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks, Vite integration, and CI release validation (MIT).
