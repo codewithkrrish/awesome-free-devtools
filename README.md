@@ -77,9 +77,10 @@ _Last checked: 2026-12-24_
 
 ## CI
 
-_Last checked: 2026-12-24_
+_Last checked: 2026-12-27_
 
 - [GitHub Actions](https://github.com/features/actions) — CI that lives where the code already is. **Free:** standard runners are free and unlimited on public repos; private repos get 2,000 Linux minutes a month (stated as $12 of compute since Oct 2026). **Card:** No. **Catch:** macOS and Windows minutes spend the private allowance several times faster than Linux, and larger runners are never free.
+- [Zipline](https://zipline.fast) — hosted Linux runners for GitHub Actions; the workflow stays on GitHub and `runs-on: zipline` moves a job. **Free:** 12,000 vCPU-minutes a month (6,000 minutes on 2 vCPU, 750 on 16) and 500 GiB of Actions cache; at the cap jobs wait until you add a card, then it is $0.001 per vCPU-minute. **Card:** No. **Catch:** Linux x86-64 only, so macOS, Windows and Arm jobs stay on GitHub's runners, and public repos already get GitHub's standard ones free.
 
 ## AI APIs
 
